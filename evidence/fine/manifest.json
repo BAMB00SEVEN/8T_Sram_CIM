@@ -1,0 +1,118 @@
+{
+  "args": {
+    "points": [
+      "nom"
+    ],
+    "cells": [
+      "6T",
+      "8T",
+      "6T_P",
+      "8T_PL"
+    ],
+    "load": 20,
+    "steps": 3600,
+    "dt": 2.5,
+    "gmin": 1e-17,
+    "leak_only": false,
+    "workers": 7,
+    "out": "runs/release/fine"
+  },
+  "ngspice": "******\n** ngspice-44.2 : Circuit level simulation program\n** Compiled with KLU Direct Linear Solver\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2024, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html\n** Creation Date: Sun Jan 12 08:19:15 UTC 2025\n******\n",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sha256": {
+    "circuits/cells.spice": "ca699dc4cd8b9570c047d954b77b7c59c87fc0c3e42bbce346d64a3cbad9617e",
+    "circuits/logic.spice": "3426b95da1c724dead0b787e97a9dbe220a649fb15f12ec3c03145f7075abbaa",
+    "scripts/plot.py": "2d940ae3b48566f286c77d99774c4aee8d025ee7bb59049f3a5c61f59ef90c9d",
+    "scripts/run.py": "44377c36e20bca413a184fa9a0bf4ab45be84b5695efd0b32c81a0901a54d53a",
+    "scripts/bench.py": "2983b22a90dc8a97345a2e25ddbaf8a4e5b48e18829a3e9ca59c6b395d18b830",
+    "scripts/summary.py": "7f1d016cad82e1fe5e23f6d7cd563296d2e07509705a3ce7f893af2df7d5e95a",
+    "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.corner.spice": "0c03b2e5727c414942f1d2b27e19a68724fb84be90b2c73b361ad41779311130",
+    "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.spice": "3d706d50cf2e57175aea78bcf27e4ee07d9f750b154a4b06e6090531364a831b",
+    "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice": "24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818",
+    "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/cells/pfet_01v8/sky130_fd_pr__pfet_01v8__tt.corner.spice": "641d251a08bf9ddcfc67ba4bd4698ae1978d09447eb6ebf90055fdf3d21917ab",
+    "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/cells/pfet_01v8/sky130_fd_pr__pfet_01v8__tt.pm3.spice": "bf40d8c358fc11998f60f3734208dce44c206b0007a51c7bb5680f55d41a5c55",
+    "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/cells/pfet_01v8/sky130_fd_pr__pfet_01v8__mismatch.corner.spice": "f4d560668712678ea60641de923fce7691e64acda951949f840986837c31741a",
+    "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/models/parameters/lod.spice": "6200b50c14eebb68d8009ca68e452d4c045e2d25d7438ee417c155883527fd7c"
+  },
+  "points": {
+    "nom": [
+      "tt",
+      1.8,
+      27
+    ],
+    "hot": [
+      "tt",
+      1.8,
+      85
+    ],
+    "low": [
+      "tt",
+      1.62,
+      27
+    ],
+    "slow": [
+      "ss",
+      1.62,
+      85
+    ],
+    "fast": [
+      "ff",
+      1.8,
+      0
+    ],
+    "ffhot": [
+      "ff",
+      1.8,
+      85
+    ],
+    "sf": [
+      "sf",
+      1.8,
+      27
+    ],
+    "fs": [
+      "fs",
+      1.8,
+      27
+    ]
+  },
+  "sizes": {
+    "6T": [
+      1,
+      0.15
+    ],
+    "8T": [
+      1,
+      0.15
+    ],
+    "8T_W": [
+      0.42,
+      0.15
+    ],
+    "8T_L": [
+      1,
+      0.18
+    ],
+    "8T_WL": [
+      0.42,
+      0.18
+    ],
+    "8T_L25": [
+      1,
+      0.25
+    ],
+    "8T_P": [
+      1,
+      0.15
+    ],
+    "8T_PL": [
+      1,
+      0.18
+    ],
+    "6T_P": [
+      1,
+      0.15
+    ]
+  }
+}
