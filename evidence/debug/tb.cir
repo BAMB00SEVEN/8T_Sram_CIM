@@ -1,0 +1,86 @@
+* 8T / fast / schematic
+.include "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__ff.corner.spice"
+.include "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__mismatch.corner.spice"
+.include "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/cells/pfet_01v8/sky130_fd_pr__pfet_01v8__ff.corner.spice"
+.include "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/cells/pfet_01v8/sky130_fd_pr__pfet_01v8__mismatch.corner.spice"
+.include "/workspace/scratch/22af9aa0ef5d/work/skywater-pdk-libs-sky130_fd_pr-main/models/parameters/lod.spice"
+.option scale=1u
+.param sky130_fd_pr__nfet_01v8__dlc_rotweak=0 sky130_fd_pr__pfet_01v8__dlc_rotweak=0
+
+.temp 0
+.param vs=1.8 rw=1 rl=0.15 pl=0.15
+.options method=gear reltol=1e-5 abstol=1e-15 vntol=1e-7 gmin=1e-16
+* Dimensions in um, explicit schematic junction estimate (0.29 um depth).
+.subckt nch d g s b params: width=0.42 length=0.15
+Xf d g s b sky130_fd_pr__nfet_01v8 w={width} l={length} nf=1
++ ad={0.29*width} as={0.29*width} pd={2*(width+0.29)} ps={2*(width+0.29)}
+.ends nch
+.subckt pch d g s b params: width=0.42 length=0.15
+Xf d g s b sky130_fd_pr__pfet_01v8 w={width} l={length} nf=1
++ ad={0.29*width} as={0.29*width} pd={2*(width+0.29)} ps={2*(width+0.29)}
+.ends pch
+
+.subckt halfcell y x bl wl vp
+Xp y x vp vp pch width=0.42 length={pl}
+Xn y x 0 0 nch width=1.26
+Xa bl wl y 0 nch width=0.65
+.ends halfcell
+.subckt cell6 q qb bl blb wl vp
+Xleft q qb bl wl vp halfcell
+Xright qb q blb wl vp halfcell
+.ends cell6
+.subckt readport rbl rwl q
+Xsel rbl rwl mid 0 nch width={rw} length={rl}
+Xdata mid q 0 0 nch width={rw} length={rl}
+.ends readport
+.subckt cell8 q qb bl blb wl vp rbl rwl
+Xcore q qb bl blb wl vp cell6
+Xread rbl rwl q readport
+.ends cell8
+
+.subckt inv in out vp
+Xp out in vp vp pch width=1
+Xn out in 0 0 nch width=0.5
+.ends inv
+.subckt and2 a b y vp
+Xp1 bar a vp vp pch width=1
+Xp2 bar b vp vp pch width=1
+Xn1 bar a mid 0 nch width=1
+Xn2 mid b 0 0 nch width=1
+Xbuf bar y vp inv
+.ends and2
+.subckt or2 a b y vp
+Xp1 mid a vp vp pch width=2
+Xp2 bar b mid vp pch width=2
+Xn1 bar a 0 0 nch width=0.5
+Xn2 bar b 0 0 nch width=0.5
+Xbuf bar y vp inv
+.ends or2
+
+VDD vp 0 1.8
+Vreq req 0 pulse({vs} 0 2n 50p 50p 2.9n 20n)
+Vpre preb 0 pulse({vs} 0 1n 50p 50p 4.4n 20n)
+Xpre preb pc vp inv
+Xwl req sel vp inv
+Cout out 0 5f
+.nodeset v(q0)={1*vs} v(b0)={0*vs}
+Xmem0 q0 b0 vp vp 0 vp rb0 sel cell8
+Xprb0 rb0 pc vp vp pch width=2
+Crb0 rb0 0 20f
+Xs0 rb0 d0 vp inv
+.nodeset v(q1)={1*vs} v(b1)={0*vs}
+Xmem1 q1 b1 vp vp 0 vp rb1 sel cell8
+Xprb1 rb1 pc vp vp pch width=2
+Crb1 rb1 0 20f
+Xs1 rb1 d1 vp inv
+Xgate d0 d1 out vp and2
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=12
+set num_threads=1
+tran 5p 9n 0 5p
+wrdata wave.dat v(req) v(pc) v(sel) v(q0) v(b0) v(q1) v(b1) v(out) v(rb0) v(rb1) v(d0) v(d1) i(vdd)
+quit
+.endc
+.end

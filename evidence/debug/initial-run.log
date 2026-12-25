@@ -1,0 +1,98 @@
+36/36 passed in runs/study/screen
+FAIL runs/study/base/fast/6T/near_and01 check voltages
+FAIL runs/study/base/fast/6T/near_and00 check voltages
+FAIL runs/study/base/fast/6T/near_or00 check voltages
+FAIL runs/study/base/fast/6T/near_and10 check voltages
+FAIL runs/study/base/fast/6T/near_or01 check voltages
+FAIL runs/study/base/fast/6T/near_or10 check voltages
+FAIL runs/study/base/fast/8T/near_and00 check voltages
+FAIL runs/study/base/fast/6T/near_or11 check voltages
+FAIL runs/study/base/fast/6T/near_and11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T/near_and01 check voltages
+FAIL runs/study/base/fast/8T/near_and11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T/near_or01 check voltages
+FAIL runs/study/base/fast/8T/near_or10 check voltages
+FAIL runs/study/base/fast/8T/cim_and10 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T/cim_and00 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T/near_or00 check voltages
+FAIL runs/study/base/fast/8T/near_or11 check voltages
+FAIL runs/study/base/fast/8T/cim_or11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T/cim_or01 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T/cim_or10 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T/near_and10 check voltages
+FAIL runs/study/base/fast/8T/cim_and01 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T/cim_and11 check voltages
+FAIL runs/study/base/fast/6T_P/near_and00 check voltages
+FAIL runs/study/base/fast/6T_P/near_and10 check voltages
+FAIL runs/study/base/fast/6T_P/near_and11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T/cim_or00 check voltages
+FAIL runs/study/base/fast/6T_P/near_or01 check voltages
+FAIL runs/study/base/fast/6T_P/near_or11 check voltages
+FAIL runs/study/base/fast/6T_P/near_or10 check voltages
+FAIL runs/study/base/fast/6T_P/near_and01 check voltages
+FAIL runs/study/base/fast/8T_PL/near_and00 check voltages
+FAIL runs/study/base/fast/8T_PL/near_and01 check voltages
+FAIL runs/study/base/fast/8T_PL/near_or00 check voltages
+FAIL runs/study/base/fast/8T_PL/near_and11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T_PL/near_and10 check voltages
+FAIL runs/study/base/fast/6T_P/near_or00 check voltages
+FAIL runs/study/base/fast/8T_PL/near_or11 check voltages
+FAIL runs/study/base/fast/8T_PL/cim_and00 check voltages
+FAIL runs/study/base/fast/8T_PL/cim_and01 check voltages
+FAIL runs/study/base/fast/8T_PL/cim_and10 check voltages
+FAIL runs/study/base/fast/8T_PL/cim_or01 check voltages
+FAIL runs/study/base/fast/8T_PL/cim_or00 check voltages
+FAIL runs/study/base/fast/8T_PL/near_or01 check voltages
+FAIL runs/study/base/fast/8T_PL/cim_or10 check voltages
+FAIL runs/study/base/fast/8T_PL/cim_or11 check voltages
+FAIL runs/study/base/fast/8T_PL/near_or10 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/fast/8T_PL/cim_and11 check voltages
+FAIL runs/study/base/sf/6T/near_and00 check voltages
+FAIL runs/study/base/sf/6T/near_and01 check voltages
+FAIL runs/study/base/sf/6T/near_and11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/6T/near_and10 check voltages
+FAIL runs/study/base/sf/6T/near_or10 check voltages
+FAIL runs/study/base/sf/6T/near_or11 check voltages
+FAIL runs/study/base/sf/8T/near_and10 check voltages
+FAIL runs/study/base/sf/8T/near_and00 check voltages
+FAIL runs/study/base/sf/8T/near_or00 check voltages
+FAIL runs/study/base/sf/8T/near_and01 check voltages
+FAIL runs/study/base/sf/6T/near_or00 check voltages
+FAIL runs/study/base/sf/6T/near_or01 check voltages
+FAIL runs/study/base/sf/8T/near_or01 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T/near_and11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T/cim_and00 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T/cim_or00 check voltages
+FAIL runs/study/base/sf/8T/cim_or01 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T/cim_and11 check voltages
+FAIL runs/study/base/sf/8T/near_or11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T/cim_or10 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T/cim_or11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T/cim_and01 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T/near_or10 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T/cim_and10 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/6T_P/near_and00 check voltages
+FAIL runs/study/base/sf/6T_P/near_and01 check voltages
+FAIL runs/study/base/sf/6T_P/near_and11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/6T_P/near_or00 check voltages
+FAIL runs/study/base/sf/6T_P/near_or11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T_PL/near_and00 check voltages
+FAIL runs/study/base/sf/8T_PL/near_and01 check voltages
+FAIL runs/study/base/sf/6T_P/near_and10 check voltages
+FAIL runs/study/base/sf/8T_PL/near_and11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T_PL/near_or00 check voltages
+FAIL runs/study/base/sf/6T_P/near_or10 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/6T_P/near_or01 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T_PL/near_or01 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T_PL/near_or11 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T_PL/cim_and00 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T_PL/cim_and11 check voltages
+FAIL runs/study/base/sf/8T_PL/near_and10 check voltages
+FAIL runs/study/base/sf/8T_PL/cim_or01 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T_PL/cim_or00 check voltages
+FAIL runs/study/base/sf/8T_PL/cim_or10 check voltages
+FAIL runs/study/base/sf/8T_PL/near_or10 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T_PL/cim_and01 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T_PL/cim_and10 missing rising crossing 0.9 in 2..4.9
+FAIL runs/study/base/sf/8T_PL/cim_or11 check voltages
+448/544 passed in runs/study/base
