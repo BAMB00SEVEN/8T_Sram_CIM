@@ -1,0 +1,6 @@
+AB   6T   8T   CIM   (AND OR)
+00   00   00   00
+01   01   01   01
+10   01   01   01
+11   11   11   11
+PASS 24 logic checks
