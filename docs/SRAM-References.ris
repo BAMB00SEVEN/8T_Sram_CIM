@@ -1,0 +1,628 @@
+TY  - JOUR
+ID  - SRAM01
+TI  - Static-noise margin analysis of MOS SRAM cells
+AU  - Seevinck, E.
+AU  - List, F.J.
+AU  - Lohstroh, J.
+PY  - 1987
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 22
+IS  - 5
+SP  - 748
+EP  - 754
+DO  - 10.1109/jssc.1987.1052809
+UR  - https://doi.org/10.1109/jssc.1987.1052809
+KW  - SRAM
+KW  - How to measure cell stability
+N1  - Capstone reading notes [01]. 1. The authors model how much steady voltage noise a cross-coupled SRAM cell can tolerate before its stored bit flips. 2. The side of the largest square that fits between the two inverter curves gives the static noise margin (SNM). The smaller lobe limits the cell. 3. Plot separate hold and read butterfly curves for 6T and 8T. Keep both axes at the same scale and report the smaller margin in millivolts.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM02
+TI  - Read Stability and Write-Ability Analysis of SRAM Cells for Nanometer Technologies
+AU  - Grossar, E.
+AU  - Stucchi, M.
+AU  - Maex, K.
+AU  - Dehaene, W.
+PY  - 2006
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 41
+IS  - 11
+SP  - 2577
+EP  - 2588
+DO  - 10.1109/jssc.2006.883344
+UR  - https://doi.org/10.1109/jssc.2006.883344
+L1  - https://lirias.kuleuven.be/retrieve/b678ddf6-09eb-46e7-a73d-8c876310fadb
+KW  - SRAM
+KW  - How to measure cell stability
+N1  - Capstone reading notes [02]. 1. The authors sweep a storage-node voltage and measure the current needed to hold it there. The resulting N-shaped curve exposes read and write limits. 2. Two cells with similar voltage margins can resist different amounts of injected current. A voltage-only comparison hides this difference. 3. After measuring SNM, test writes in both directions. Add an N-curve if two sizing choices give similar SNM but different write behavior.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM03
+TI  - Static Noise Margin Variation for Sub-threshold SRAM in 65-nm CMOS
+AU  - Calhoun, B.H.
+AU  - Chandrakasan, A.P.
+PY  - 2006
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 41
+IS  - 7
+SP  - 1673
+EP  - 1679
+DO  - 10.1109/jssc.2006.873215
+UR  - https://doi.org/10.1109/jssc.2006.873215
+KW  - SRAM
+KW  - Sizing and device variation
+N1  - Capstone reading notes [03]. 1. The authors vary transistor sizes, temperature, supply voltage and local and global threshold voltages in subthreshold SRAM. 2. The low end of the SNM distribution determines which cells fail first. A model that fits the typical cell can miss those weak cells. 3. Keep the process, voltage and temperature sweep. Add local mismatch trials with validated models before estimating a failure probability.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM04
+TI  - Impact of intrinsic parameter fluctuations in decanano MOSFETs on yield and functionality of SRAM cells
+AU  - Cheng, B.
+AU  - Roy, S.
+AU  - Roy, G.
+AU  - Adamu-Lema, F.
+AU  - Asenov, A.
+PY  - 2005
+JO  - Solid-State Electronics
+VL  - 49
+IS  - 5
+SP  - 740
+EP  - 746
+DO  - 10.1016/j.sse.2004.09.005
+UR  - https://doi.org/10.1016/j.sse.2004.09.005
+KW  - SRAM
+KW  - Sizing and device variation
+N1  - Capstone reading notes [04]. 1. The authors simulate random dopant placement in transistors with 35 nm physical gates and carry the device differences into a 6T cell model. 2. Random doping changes the noise margin even when the drawn transistor dimensions are identical. This creates cell-to-cell variation. 3. Explain why a global process corner cannot capture every mismatch between the left and right inverters. Keep yield claims separate from corner checks.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM05
+TI  - An 8T-SRAM for Variability Tolerance and Low-Voltage Operation in High-Performance Caches
+AU  - Chang, Leland
+AU  - Montoye, Robert K.
+AU  - Nakamura, Yutaka
+AU  - Batson, Kevin A.
+AU  - Eickemeyer, Richard J.
+AU  - Dennard, Robert H.
+AU  - Haensch, Wilfried
+AU  - Jamsek, Damir
+PY  - 2008
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 43
+IS  - 4
+SP  - 956
+EP  - 963
+DO  - 10.1109/jssc.2007.917509
+UR  - https://doi.org/10.1109/jssc.2007.917509
+KW  - SRAM
+KW  - The isolated 8T read port
+N1  - Capstone reading notes [05]. 1. The authors separate the read path from the storage nodes, then design the surrounding 8T array for operation across a wide voltage range. 2. Their 32 kb subarray ran at 5.3 GHz at 1.2 V and 295 MHz at 0.41 V. Reliable low-voltage operation came with a speed trade-off. 3. In Xschem, keep the write wordline low during a read. Compare the disturbance at the stored zero and the read delay against 6T.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM06
+TI  - A 256 kb 65 nm 8T Subthreshold SRAM Employing Sense-Amplifier Redundancy
+AU  - Verma, Naveen
+AU  - Chandrakasan, Anantha P.
+PY  - 2008
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 43
+IS  - 1
+SP  - 141
+EP  - 149
+DO  - 10.1109/jssc.2007.908005
+UR  - https://doi.org/10.1109/jssc.2007.908005
+L1  - https://www.princeton.edu/~nverma/VermaLabSite/Publications/2008/2008_verma_jssc_jan.pdf
+KW  - SRAM
+KW  - The isolated 8T read port
+N1  - Capstone reading notes [06]. 1. The design combines an isolated 8T read port with redundant sense amplifiers to address errors in detecting small bitline signals. 2. The 256 kb SRAM operated down to 350 mV. Redundancy cut read errors by a factor of five compared with enlarging the sense devices. 3. Check whether the receiver makes the right decision by the deadline. A cell can retain its value even when the receiver reads it incorrectly.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM07
+TI  - A 160 mV Robust Schmitt Trigger Based Subthreshold SRAM
+AU  - Kulkarni, Jaydeep P.
+AU  - Kim, Keejong
+AU  - Roy, Kaushik
+PY  - 2007
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 42
+IS  - 10
+SP  - 2303
+EP  - 2313
+DO  - 10.1109/jssc.2007.897148
+UR  - https://doi.org/10.1109/jssc.2007.897148
+L1  - https://sites.utexas.edu/CRL/wp-content/uploads/sites/4417/2018/11/5_ST1_JSSC.pdf
+KW  - SRAM
+KW  - Other ways to protect a read
+N1  - Capstone reading notes [07]. 1. A 10T Schmitt-trigger cell changes the inverter switching threshold through feedback to resist a read disturbance. 2. At 400 mV, the authors report 1.56 times the read SNM of their conventional 6T reference. They also demonstrated operation at 160 mV. 3. Compare how the circuits protect a stored zero. The Schmitt trigger changes the switching threshold, while your 8T port isolates the storage node.
+ER  - 
+
+TY  - CPAPER
+ID  - SRAM08
+TI  - A 32kb 10T Subthreshold SRAM Array with Bit-Interleaving and Differential Read Scheme in 90nm CMOS
+AU  - Chang, Ik Joon
+AU  - Kim, Jae-Joon
+AU  - Park, Sang Phill
+AU  - Roy, Kaushik
+PY  - 2008
+T2  - 2008 IEEE International Solid-State Circuits Conference - Digest of Technical Papers
+SP  - 388
+EP  - 389, 622
+DO  - 10.1109/isscc.2008.4523220
+UR  - https://doi.org/10.1109/isscc.2008.4523220
+KW  - SRAM
+KW  - Other ways to protect a read
+N1  - Capstone reading notes [08]. 1. The authors combine a differential 10T read path with bit interleaving, which separates neighboring physical bits across logical words. 2. Their 32 kb chip operated at 31.25 kHz at 0.18 V. Driving the wordline more strongly enabled operation at 0.16 V. 3. When citing minimum voltage, include the frequency and any wordline boost. Count the extra read line and its sensing circuitry in area comparisons.
+ER  - 
+
+TY  - CPAPER
+ID  - SRAM09
+TI  - SRAM leakage suppression by minimizing standby supply voltage
+AU  - Qin, Huifang
+AU  - Cao, Yu
+AU  - Markovic, Dejan
+AU  - Vladimirescu, Andrei
+AU  - Rabaey, Jan
+PY  - 2004
+T2  - Proceedings of the 5th International Symposium on Quality Electronic Design (ISQED 2004)
+SP  - 55
+EP  - 60
+DO  - 10.1109/isqed.2004.1283650
+UR  - https://doi.org/10.1109/isqed.2004.1283650
+L1  - https://www2.eecs.berkeley.edu/bears/2004/STARS/final/qin.pdf
+KW  - SRAM
+KW  - Reducing standby leakage
+N1  - Capstone reading notes [09]. 1. The authors find the lowest standby supply that preserves a bit, called the data retention voltage, and test their model on a 4 KB SRAM. 2. Their memory retained data below 300 mV with more than 90% leakage power savings under the reported standby conditions. 3. Keep the supply fixed during the sizing comparison. For a separate retention test, lower the supply, restore it and read back both stored states.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM10
+TI  - A 28 nm Configurable Memory (TCAM/BCAM/SRAM) Using Push-Rule 6T Bit Cell Enabling Logic-in-Memory
+AU  - Jeloka, Supreet
+AU  - Akesh, Naveen Bharathwaj
+AU  - Sylvester, Dennis
+AU  - Blaauw, David
+PY  - 2016
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 51
+IS  - 4
+SP  - 1009
+EP  - 1021
+DO  - 10.1109/jssc.2016.2515510
+UR  - https://doi.org/10.1109/jssc.2016.2515510
+L1  - https://blaauw.engin.umich.edu/wp-content/uploads/sites/342/2018/02/Jeloka-A-28nm-configurable-memory.pdf
+KW  - SRAM
+KW  - Boolean logic on shared bitlines
+N1  - Capstone reading notes [10]. 1. The authors reuse standard 6T cells for storage, content search and logic by selecting multiple words and sensing their shared bitlines. 2. The chip performed AND and NOR on stored words. A logic operation between two 64-bit words ran at 787 MHz at 1 V. 3. Label your two independent 6T reads followed by a logic gate as near-memory logic. A shared-bitline 6T baseline needs its own read-disturb test.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM11
+TI  - X-SRAM: Enabling In-Memory Boolean Computations in CMOS Static Random Access Memories
+AU  - Agrawal, Amogh
+AU  - Jaiswal, Akhilesh
+AU  - Lee, Chankyu
+AU  - Roy, Kaushik
+PY  - 2018
+JO  - IEEE Transactions on Circuits and Systems I: Regular Papers
+VL  - 65
+IS  - 12
+SP  - 4219
+EP  - 4232
+DO  - 10.1109/tcsi.2018.2848999
+UR  - https://doi.org/10.1109/tcsi.2018.2848999
+L1  - https://arxiv.org/pdf/1712.05096
+KW  - SRAM
+KW  - Boolean logic on shared bitlines
+N1  - Capstone reading notes [11]. 1. X-SRAM activates multiple read paths in 8T and differential 8+T cells so the bitlines combine operands. Some schemes also store the result directly. 2. The simulations demonstrate functions including NOR, NAND and XOR using different sensing arrangements. The readout circuit determines which function is available. 3. In your 8T circuit, true inputs give NOR on the shared line and OR after inversion. For AND, include the cost of preparing complemented inputs.
+ER  - 
+
+TY  - CPAPER
+ID  - SRAM12
+TI  - Compute Caches
+AU  - Aga, Shaizeen
+AU  - Jeloka, Supreet
+AU  - Subramaniyan, Arun
+AU  - Narayanasamy, Satish
+AU  - Blaauw, David
+AU  - Das, Reetuparna
+PY  - 2017
+T2  - 2017 IEEE International Symposium on High Performance Computer Architecture (HPCA)
+SP  - 481
+EP  - 492
+DO  - 10.1109/hpca.2017.21
+UR  - https://doi.org/10.1109/hpca.2017.21
+L1  - https://blaauw.engin.umich.edu/wp-content/uploads/sites/342/2018/03/Aga-Compute-Caches.pdf
+KW  - SRAM
+KW  - From one cell to a full array
+N1  - Capstone reading notes [12]. 1. Compute Caches uses cache bitlines to combine stored data in place and adds control support so software can request these operations. 2. Across the evaluated data-intensive workloads, the authors report 1.9× performance and a 2.4-fold reduction in energy against their baseline. 3. Count operand placement, operation commands and result writes when extending the two-row test to a full word. Track how many transfers are avoided.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM13
+TI  - Neural Cache: Bit-Serial In-Cache Acceleration of Deep Neural Networks
+AU  - Eckert, Charles
+AU  - Wang, Xiaowei
+AU  - Wang, Jingcheng
+AU  - Subramaniyan, Arun
+AU  - Sylvester, Dennis
+AU  - Blaauw, David
+AU  - Das, Reetuparna
+AU  - Iyer, Ravi
+PY  - 2019
+JO  - IEEE Micro
+VL  - 39
+IS  - 3
+SP  - 11
+EP  - 19
+DO  - 10.1109/mm.2019.2908101
+UR  - https://doi.org/10.1109/mm.2019.2908101
+KW  - SRAM
+KW  - Evidence for edge AI inference
+N1  - Capstone reading notes [13]. 1. Neural Cache organizes data across cache bitlines and processes one bit position at a time so many inference operations run in parallel. 2. The authors report a 128-fold efficiency improvement over the GPU in their evaluation, with a modeled area overhead of 2%. 3. For an AND-based activation mask, count data rearrangement, bit cycles and writeback. Compare total work for one layer with and without masking.
+ER  - 
+
+TY  - CPAPER
+ID  - SRAM14
+TI  - An energy-efficient VLSI architecture for pattern recognition via deep embedding of computation in SRAM
+AU  - Kang, Mingu
+AU  - Keel, Min-Sun
+AU  - Shanbhag, Naresh R.
+AU  - Eilert, Sean
+AU  - Curewitz, Ken
+PY  - 2014
+T2  - 2014 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+SP  - 8326
+EP  - 8330
+DO  - 10.1109/icassp.2014.6855225
+UR  - https://doi.org/10.1109/icassp.2014.6855225
+L1  - https://shanbhag.ece.illinois.edu/publications/Mingu-ICASSP2014.pdf
+KW  - SRAM
+KW  - Evidence for edge AI inference
+N1  - Capstone reading notes [14]. 1. The authors read several SRAM rows together and use analog processing to perform pattern recognition. They model errors in the analog signal path. 2. Their simulation estimated 63% energy savings over the conventional system, with little change in the probability of detecting a pattern. 3. Use OR as an event flag on a small labeled dataset. Report missed events and false alarms alongside energy per decision.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM15
+TI  - A 64-Tile 2.4-Mb In-Memory-Computing CNN Accelerator Employing Charge-Domain Compute
+AU  - Valavi, Hossein
+AU  - Ramadge, Peter J.
+AU  - Nestler, Eric
+AU  - Verma, Naveen
+PY  - 2019
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 54
+IS  - 6
+SP  - 1789
+EP  - 1799
+DO  - 10.1109/jssc.2019.2899730
+UR  - https://doi.org/10.1109/jssc.2019.2899730
+L1  - https://swh.princeton.edu/~nverma/VermaLabSite/Publications/2019/ValaviRamadgeNestlerVerma_JSSC2019.pdf
+KW  - SRAM
+KW  - Time and charge in SRAM computing
+N1  - Capstone reading notes [15]. 1. This accelerator couples each 8T cell to a metal capacitor. Sixty-four tiles use charge to perform convolution and feed subsequent network layers. 2. The authors report 866 TOPS/W for binary hidden-layer convolution and 1.25 TOPS/W for the first layer, which accepts analog inputs. 3. State the layer and input encoding alongside any efficiency figure. A single chip can have very different energy costs across layers.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM16
+TI  - Static noise margin trade-offs for 6T-SRAM cell sizing in 28 nm UTBB FD-SOI CMOS technology
+AU  - Olivera, Fabián
+AU  - Petraglia, Antonio
+PY  - 2018
+JO  - Microelectronics Journal
+VL  - 78
+SP  - 94
+EP  - 100
+DO  - 10.1016/j.mejo.2018.06.001
+UR  - https://doi.org/10.1016/j.mejo.2018.06.001
+KW  - SRAM
+KW  - Sizing and device variation
+N1  - Capstone reading notes [16]. 1. The authors derive a sizing parameter that balances read and write margins in a 6T cell, accounting for body bias and short-channel effects. 2. Longer transistors reduced leakage in the studied design. The authors also lowered the wordline voltage during reads to improve read margin. 3. Give the 6T control the same pull-up length change as the 8T cell. Sweep wordline voltage separately so its effect remains visible.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM17
+TI  - Low-leakage asymmetric-cell SRAM
+AU  - Azizi, N.
+AU  - Najm, F.N.
+AU  - Moshovos, A.
+PY  - 2003
+JO  - IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+VL  - 11
+IS  - 4
+SP  - 701
+EP  - 715
+DO  - 10.1109/tvlsi.2003.816139
+UR  - https://doi.org/10.1109/tvlsi.2003.816139
+L1  - https://www.eecg.utoronto.ca/~najm/papers/tvlsi03-azizi.pdf
+KW  - SRAM
+KW  - Reducing standby leakage
+N1  - Capstone reading notes [17]. 1. The authors assign different threshold voltages to the two sides of an SRAM cell to exploit workloads that store more zeros than ones. 2. One design reduced leakage sevenfold when storing zero, with a 6% stability penalty. The benefit depended on which bit was stored. 3. Report standby power for zero and one before averaging. If you later use real weights, weight those two measurements by the observed bit frequencies.
+ER  - 
+
+TY  - CPAPER
+ID  - SRAM18
+TI  - Drowsy caches: simple techniques for reducing leakage power
+AU  - Flautner, K.
+AU  - Kim, Nam Sung
+AU  - Martin, S.
+AU  - Blaauw, D.
+AU  - Mudge, T.
+PY  - 2002
+T2  - Proceedings 29th Annual International Symposium on Computer Architecture
+SP  - 148
+EP  - 157
+DO  - 10.1109/isca.2002.1003572
+UR  - https://doi.org/10.1109/isca.2002.1003572
+L1  - https://web.eecs.umich.edu/~manowar/publications/drowsy-caches-ISCA2002.pdf
+KW  - SRAM
+KW  - From one cell to a full array
+N1  - Capstone reading notes [18]. 1. The authors lower the supply of inactive cache lines while keeping their contents. Accessing a sleeping line requires waking it first. 2. Their architecture study found that about 80–90% of lines could remain drowsy with less than 1% performance loss for the workloads studied. 3. Calculate the idle time needed to recover the energy of entering and leaving sleep. Use an edge sensor’s actual duty cycle when available.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM19
+TI  - A FinFET-based low-power, stable 8T SRAM cell with high yield
+AU  - Mani, Elangovan
+AU  - Nimmagadda, Padmaja
+AU  - Basha, Shaik Javid
+AU  - El-Meligy, Mohammed A.
+AU  - Mahmoud, Haitham A.
+PY  - 2024
+JO  - AEU - International Journal of Electronics and Communications
+VL  - 175
+SP  - 155102
+DO  - 10.1016/j.aeue.2023.155102
+UR  - https://doi.org/10.1016/j.aeue.2023.155102
+KW  - SRAM
+KW  - Other ways to protect a read
+N1  - Capstone reading notes [19]. 1. This single-ended 8T design stacks transistors and controls leakage through the read bitline. The authors simulated it in a 10 nm FinFET process. 2. At 0.35 V, it achieved 2.59 times the read stability of the 6T reference and used 28.25% less read power in that comparison. 3. Measure active read power separately from idle leakage. Recheck the stacking effect in SKY130, where the transistor technology differs.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM20
+TI  - Ultra8T: A sub-threshold 8T SRAM with leakage detection
+AU  - Shen, Shan
+AU  - Xu, Hao
+AU  - Zhou, Yongliang
+AU  - Ling, Ming
+AU  - Yu, Wenjian
+PY  - 2024
+JO  - Integration
+VL  - 98
+SP  - 102233
+DO  - 10.1016/j.vlsi.2024.102233
+UR  - https://doi.org/10.1016/j.vlsi.2024.102233
+L1  - https://arxiv.org/pdf/2306.08936
+KW  - SRAM
+KW  - The isolated 8T read port
+N1  - Capstone reading notes [20]. 1. Ultra8T estimates how long a precharged read bitline can be observed before leakage risks producing an incorrect decision. 2. The 28 nm simulation reported a 1.11 µs read at 0.25 V. The lowest reported energy, 1.69 pJ, occurred at the higher voltage of 0.4 V. 3. For a shared read bitline, compare the latest safe sampling time for input 00 with the earliest valid time for 01 and 10. Look for overlap.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM21
+TI  - A Voltage Scalable 0.26 V, 64 kb 8T SRAM With Vmin Lowering Techniques and Deep Sleep Mode
+AU  - Kim, Tae-Hyoung
+AU  - Liu, Jason
+AU  - Kim, Chris H.
+PY  - 2009
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 44
+IS  - 6
+SP  - 1785
+EP  - 1795
+DO  - 10.1109/jssc.2009.2020201
+UR  - https://doi.org/10.1109/jssc.2009.2020201
+L1  - https://people.ece.umn.edu/groups/VLSIresearch/papers/2009/JSSC09_8TSRAM.pdf
+KW  - SRAM
+KW  - From one cell to a full array
+N1  - Capstone reading notes [21]. 1. A replica bitline helps compensate for leakage from unselected cells, which can resemble a valid read current at low supply voltage. 2. The authors demonstrated a 64 kb 8T SRAM at 0.26 V with 512 cells per bitline. The data in idle rows affected bitline leakage. 3. Add unselected read stacks to the shared column. Test all-zero and all-one background patterns and record the false discharge at the sample time.
+ER  - 
+
+TY  - CPAPER
+ID  - SRAM22
+TI  - SRAM dynamic stability: Theory, variability and analysis
+AU  - Dong, Wei
+AU  - Li, Peng
+AU  - Huang, Garng M.
+PY  - 2008
+T2  - 2008 IEEE/ACM International Conference on Computer-Aided Design
+SP  - 378
+EP  - 385
+DO  - 10.1109/iccad.2008.4681601
+UR  - https://doi.org/10.1109/iccad.2008.4681601
+L1  - https://www.cecs.uci.edu/~papers/iccad08/PDFs/Papers/05C.1.pdf
+KW  - SRAM
+KW  - How to measure cell stability
+N1  - Capstone reading notes [22]. 1. The authors track how the two storage voltages move during a finite disturbance and find the boundary between recovery and a bit flip. 2. Pulse length matters. A brief disturbance can end while the cell can still recover, even if a sustained disturbance would flip it. 3. Sweep the wordline pulse width in ngspice. Plot both storage nodes after the pulse and check that they return to the intended state.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM23
+TI  - A Low-Voltage Processor for Sensing Applications With Picowatt Standby Mode
+AU  - Hanson, Scott
+AU  - Seok, Mingoo
+AU  - Lin, Yu-Shiang
+AU  - Foo, ZhiYoong
+AU  - Kim, Daeyeon
+AU  - Lee, Yoonmyung
+AU  - Liu, Nurrachman
+AU  - Sylvester, Dennis
+AU  - Blaauw, David
+PY  - 2009
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 44
+IS  - 4
+SP  - 1145
+EP  - 1155
+DO  - 10.1109/jssc.2009.2014205
+UR  - https://doi.org/10.1109/jssc.2009.2014205
+L1  - https://blaauw.engin.umich.edu/wp-content/uploads/sites/342/2018/02/Hanson-A-Low-Voltage-Processor-for-Sensing-Applications-with-Picowatt-Standby-Mode.pdf
+KW  - SRAM
+KW  - Reducing standby leakage
+N1  - Capstone reading notes [23]. 1. The Phoenix processor uses stacked devices and longer gates in its SRAM storage inverters. The access devices keep their original lengths to protect writes. 2. Figure 9 reports about half the leakage when gate length increased from 0.35 to 0.50 µm in the studied circuit. 3. Change the pull-ups alone, then the read stack alone, then both. Compare the leakage saving against the slower of the two write directions.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM24
+TI  - Radiation-hardened 8T SRAM-based in-memory computing architecture
+AU  - Ahmed, Sagheer
+AU  - Kour, Sandeep
+AU  - Soni, Sagar
+AU  - Kannaujiya, Aryan
+AU  - Shah, Ambika Prasad
+PY  - 2026
+JO  - Memories - Materials, Devices, Circuits and Systems
+VL  - 14
+SP  - 100144
+DO  - 10.1016/j.memori.2026.100144
+UR  - https://doi.org/10.1016/j.memori.2026.100144
+L2  - https://www.sciencedirect.com/science/article/pii/S2773064626000071
+KW  - SRAM
+KW  - Boolean logic on shared bitlines
+N1  - Capstone reading notes [24]. 1. The authors use a decoupled differential read port in a radiation-hardened 8T array that supports logic and content searches. 2. The design implements six Boolean functions, including AND, OR and XOR. It reports 2.78 times the critical charge of its split-6T reference. 3. Test whether unselected cells sharing a row or column retain their data. Radiation tolerance would require a separate charge-injection experiment.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM25
+TI  - An 8b-Precison 16-Kb FDSOI 8T SRAM CIM macro based on time-domain for energy-efficient edge AI devices
+AU  - Zhou, Yongliang
+AU  - Wei, Yiming
+AU  - Xiong, Tianzhu
+AU  - Zhou, Zixuan
+AU  - Yang, Zhen
+AU  - Lin, Xiao
+AU  - Hu, Wei
+AU  - Wu, Xiulong
+AU  - Peng, Chunyu
+PY  - 2024
+JO  - Microelectronics Journal
+VL  - 151
+SP  - 106308
+DO  - 10.1016/j.mejo.2024.106308
+UR  - https://doi.org/10.1016/j.mejo.2024.106308
+KW  - SRAM
+KW  - Time and charge in SRAM computing
+N1  - Capstone reading notes [25]. 1. This 16 kb 8T macro represents partial sums through capacitor charging and uses a replica bitline to convert timing into a digital result. 2. It supports 8-bit serial inputs and 8-bit weights, with 64 accumulations per cycle and a 14-bit output in the reported MAC mode. 3. Record the number of serial cycles and the output precision when comparing designs. A single Boolean evaluation produces only one result bit.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM26
+TI  - An 8b-Precision 6T SRAM Computing-in-Memory Macro Using Time-Domain Incremental Accumulation for AI Edge Chips
+AU  - Wu, Ping-Chun
+AU  - Su, Jian-Wei
+AU  - Chung, Yen-Lin
+AU  - Hong, Li-Yang
+AU  - Ren, Jin-Sheng
+AU  - Chang, Fu-Chun
+AU  - Wu, Yuan
+AU  - Chen, Ho-Yu
+AU  - Lin, Chen-Hsun
+AU  - Hsiao, Hsu-Ming
+AU  - Li, Sih-Han
+AU  - Sheu, Shyh-Shyuan
+AU  - Chang, Shih-Chieh
+AU  - Lo, Wei-Chung
+AU  - Wu, Chih-I
+AU  - Lo, Chung-Chuan
+AU  - Liu, Ren-Shuo
+AU  - Hsieh, Chih-Cheng
+AU  - Tang, Kea-Tiong
+AU  - Chang, Meng-Fan
+PY  - 2024
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 59
+IS  - 7
+SP  - 2297
+EP  - 2309
+DO  - 10.1109/jssc.2023.3343669
+UR  - https://doi.org/10.1109/jssc.2023.3343669
+KW  - SRAM
+KW  - Time and charge in SRAM computing
+N1  - Capstone reading notes [26]. 1. The authors build a 6T macro that accumulates in the time domain. A dynamic reference and a time-to-digital converter distinguish nearby sums. 2. The 1 Mb chip achieved 39.31 TOPS/W and 6.6 ns compute latency for 8-bit MACs with 64 accumulations per cycle and a 22-bit output. 3. Use this as a 6T example when discussing multibit computation. Match precision, accumulation count and converter energy before comparing efficiency.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM27
+TI  - XNOR-SRAM: In-Memory Computing SRAM Macro for Binary/Ternary Deep Neural Networks
+AU  - Yin, Shihui
+AU  - Jiang, Zhewei
+AU  - Seo, Jae-Sun
+AU  - Seok, Mingoo
+PY  - 2020
+JO  - IEEE Journal of Solid-State Circuits
+VL  - 55
+IS  - 6
+SP  - 1733
+EP  - 1743
+DO  - 10.1109/jssc.2019.2963616
+UR  - https://doi.org/10.1109/jssc.2019.2963616
+KW  - SRAM
+KW  - Evidence for edge AI inference
+N1  - Capstone reading notes [27]. 1. XNOR-SRAM activates 256 rows together and combines ternary XNOR results on a read bitline for binary and ternary neural networks. 2. At 0.6 V, the prototype achieved 403 TOPS/W for ternary XNOR accumulation. The authors report 88.8% CIFAR-10 test accuracy. 3. For an inference claim, define a dataset, model, precision and accuracy target. Until then, describe the AND and OR tests as logic demonstrations.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM28
+TI  - 8T-SRAM Based Process-In-Memory (PIM) System With Current Mirror for Accurate MAC Operation
+AU  - Chung, Keun-Yong
+AU  - Kim, Honggu
+AU  - An, Yerim
+AU  - Seong, Kiho
+AU  - Shin, Dong-Hyun
+AU  - Baek, Kwang-Hyun
+AU  - Shim, Yong
+PY  - 2024
+JO  - IEEE Access
+VL  - 12
+SP  - 24254
+EP  - 24261
+DO  - 10.1109/access.2024.3358451
+UR  - https://doi.org/10.1109/access.2024.3358451
+L2  - https://ieeexplore.ieee.org/document/10414061
+KW  - SRAM
+KW  - From Boolean logic to arithmetic
+N1  - Capstone reading notes [28]. 1. A cascaded current mirror and carefully timed read-wordline pulses address nonlinear current summation in an 8T multiply–accumulate (MAC) circuit. 2. The fabricated system used 4-bit inputs, weights and outputs. It achieved 1.05 TOPS/W and 0.29 GOPS in the reported measurements. 3. If you extend to analog MAC, compare each measured current step with an ideal sum. Include the mirror and pulse generator in the energy budget.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM29
+TI  - 8T SRAM Cell as a Multibit Dot-Product Engine for Beyond Von Neumann Computing
+AU  - Jaiswal, Akhilesh
+AU  - Chakraborty, Indranil
+AU  - Agrawal, Amogh
+AU  - Roy, Kaushik
+PY  - 2019
+JO  - IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+VL  - 27
+IS  - 11
+SP  - 2556
+EP  - 2567
+DO  - 10.1109/tvlsi.2019.2929245
+UR  - https://doi.org/10.1109/tvlsi.2019.2929245
+L1  - https://arxiv.org/pdf/1802.08601
+KW  - SRAM
+KW  - From Boolean logic to arithmetic
+N1  - Capstone reading notes [29]. 1. The authors apply analog voltages to 8T read ports and sense the summed current to approximate a dot product with multibit weights. 2. Two configurations preserve the standard bit-cell structure. The study examines how wire resistance and threshold variations distort the result. 3. Plot read current for zero, one and two conducting rows. Distinguishing all three levels is a first test for accumulation beyond Boolean OR.
+ER  - 
+
+TY  - JOUR
+ID  - SRAM30
+TI  - Effective 8T Reconfigurable SRAM for Data Integrity and Versatile In-Memory Computing-Based AI Acceleration
+AU  - Kumar, Sreeja S.
+AU  - Nayak, Jagadish
+PY  - 2025
+JO  - Electronics
+VL  - 14
+IS  - 13
+SP  - 2719
+DO  - 10.3390/electronics14132719
+UR  - https://doi.org/10.3390/electronics14132719
+L2  - https://www.mdpi.com/2079-9292/14/13/2719
+KW  - SRAM
+KW  - From Boolean logic to arithmetic
+N1  - Capstone reading notes [30]. 1. The authors combine reconfigurable 8T storage, adjustable capacitance for MAC operations and a sense amplifier that supports several logic functions. 2. The reported critical path was 6.05 ns. The authors identify bitline processing and the sense amplifier as major contributors to that delay. 3. Measure delay both at the raw read bitline and at the buffered logic output. The difference reveals how much time the receiver adds.
+ER  - 

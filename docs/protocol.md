@@ -1,0 +1,36 @@
+# Experimental protocol
+
+## Questions and controls
+
+1. Isolate read decoupling with 8T versus 6T using identical storage and access devices.
+2. Compare 8T_PL against 8T to evaluate the proposed sizing change. Compare it to 6T_P as well to control for the same pull-up edit. Compare with the original 6T for the headline system choice.
+3. Compare separate reads plus gates between architectures. Compare shared RBL versus separate reads inside the same 8T variant. Always identify the stored encoding.
+
+| ID | PMOS pull-up L | Read stack W/L | Use |
+|---|---:|---:|---|
+| 6T | 0.15 | absent | Conventional reference |
+| 8T | 0.15 | 1.00/0.15 | Separate read |
+| 6T_P | 0.18 | absent | Same pull-up adjustment |
+| 8T_PL | 0.18 | 1.00/0.18 | Selected candidate |
+| 8T_W, 8T_L, 8T_WL, 8T_L25 | 0.15 | 0.42/0.15, 1/0.18, 0.42/0.18, 1/0.25 | Read-stack screen only |
+| 8T_P | 0.18 | 1.00/0.15 | Pull-up ablation only |
+
+Dimensions in µm. PU width 0.42, PD 1.26/0.15, access 0.65/0.15. Explicit estimated per-terminal junction area 0.29 W and perimeter 2(W + 0.29). This ignores sharing. The candidate keeps the width for read drive and uses a modest length change. Chosen after exploratory TT screening. No claim of global optimality. The matched control isolates the main source of reduced leakage. Check model bin boundaries using adjacent legal lengths before extrapolating.
+
+## Bias and timing
+
+- Compare identical model revision, corner, supply, temperature, edge times and external loads per line. Use 20 fF per dynamic bitline, 5 fF on gate output, 50 ps ideal command edges. Repeat at 10 and 40 fF. Keep both BL and BLB in 6T. An inverter senses BLB. This is a full-swing comparison, with no early differential sense amplifier. A small-swing 6T design may change the energy ranking.
+- Standby uses a DC operating point per stored value. WL and RWL low. Both write bitlines and any read bitline tied high to the measured supply. Nodeset guides convergence without forcing a solution. Check Q and QB. Report I = −I(VDD), P = VDD I per bit, mean and maximum over states. Application estimate P(p) = (1−p)P0 + pP1. Do not multiply by depth without unselected-row and peripheral models.
+- Transient cycle begins in 0. Force complementary lines using 25 Ω switches, assert write at 1.5 ns, release at 3.45 ns, restore lines, read at 6 ns, repeat with stored 0 ten ns later. Write delay uses rising WR 50% to Q crossing 50% in the intended direction. Report both and the worst. Write energy windows 0.5–5.4 and 10.5–15.4 ns. Each read window spans 5.4–9.9 ns relative to its half-cycle. Verify the state before and after, no polarity reversal, and clamped rail criteria 0.1/0.9 VDD at the sampling instants. Max read disturb is the low node peak above its pre-read value. It is distinct from SNM.
+- Report time from RD 50% to 100 mV drop on the discharging line for stored 1. The 8T read of 0 has no such crossing. Check the high level at RD start + 1.8 ns. Leave no-transition delays blank. Never label discharge delay as full access time.
+- For SNM, break both inverter feedback paths and sweep input 0 to VDD over 1800 intervals. Hold WL low. For read, clamp both 6T bitlines high with WL high for a conservative static read stress. For 8T select RWL and keep WWL low. The port connects to Q through a gate. Plot (x,left) and (right,x). Rotate via u=x−y, z=x+y. At equal u, half the separation in z is the side of an axis-aligned square. Use the maximum signed separation in each lobe and report the smaller side. This implementation assumes symmetric, monotone nominal halves and a crossing at u=0. Re-identify the three intersections before adapting to mismatch. A DC read SNM equal to hold SNM is expected with negligible DC gate loading. Transient coupling remains.
+- Compute runs initialize only Q and QB with .ic during initial solution. No forced values persist during evaluation. The write sequence is validated independently. Release precharge at 1 ns, evaluate at 2 ns, check 4.5–4.9 ns, sample at 4.8 ns, turn off selection around 5 ns and restore around 5.5 ns. Check voltage, preservation of both bits for the whole trace, sensed inputs and line recovery. Delay uses request 50% to first output 50% on transitions. Summaries give worst switching delay. Stable outputs still have a fixed sampling deadline. Report sample margin to VDD/2 separately from cell SNM.
+- Two selected independent columns feed CMOS gates for near-memory AND and OR. 6T reads both complementary bitlines per column. 8T uses one dynamic RBL per column. The CIM experiment instead connects the two read stacks to one RBL. With Q on the lower NMOS, at least one stored 1 discharges RBL. True inputs give RBL = NOR(A,B), then an inverter gives OR. Complement-coded inputs give RBL = NOR(¬A,¬B) = AND(A,B), then a two-inverter buffer. Achieving both on the same data requires rewriting, additional storage, different sensing or an extra path. Do not claim simultaneous native AND/OR. The Verilog test assumes the separate encodings are available.
+
+## Energy and reporting
+
+The trapezoidal integral of −VDD I(VDD) includes supply return and boundary interpolation. Compute 0.5–8.5 ns includes both cells, local select/precharge inverters, precharge devices, sensing, any gate and the output load. Single-cell WR/RD controls are ideal and their drive energy is excluded. Precharge and write data charging draw from VDD. Do not directly compare single-cell and two-operand energies as if the boundaries matched. Unmodeled costs include command generators, decoder, global wiring, output retention, data movement and programming. Compute Pavg (µW) = E (fJ) / 8 ns. Gross energy includes standby. To extract incremental dynamic energy, simulate an idle copy of the identical circuit and input over the same window and subtract its integral. Do not substitute single-bit leakage. EDP = mean cycle energy × worst switching delay, a deliberately conservative aggregate. Report in fJ·ps.
+
+Weight all four input pairs equally unless reporting a data distribution. Reweight per-vector CSV for a workload. Lower-is-better gain = 100 (baseline − candidate) / baseline. Reverse sign for SNM. Use paired rows, include absolute values and show negative gains. If K uses share pre-complemented inputs, Eeffective = Ecore + (Einvert + Eprogram + Eextra storage)/K with all costs on a common basis. For the nominal candidate the AND core saves about 21.30 fJ per use versus near AND. Any added per-use cost above that erases the advantage. Model this before making end-to-end claims.
+
+Eight selected conditions, no statistical yield estimate. The manifest lists exact corners. Halve timestep, double VTC resolution and reduce gmin together as a numerical sensitivity check. Refine one at a time if differences matter. For a subsequent study use a verified mismatch model, pair seeds, record initialization failures, report success fraction with a binomial interval, percentiles and sample count. Repeating a deterministic transient provides no independent samples. Optional extensions include wordline write-trip voltage by continuation, minimum successful write pulse by bisection, half-selects, loaded columns, read-reference offset, idle subtraction and a realistic 6T differential receiver. Dynamic write delay alone is not a write margin.
