@@ -1,0 +1,18 @@
+.subckt inv in out vp
+Xp out in vp vp pch width=1
+Xn out in 0 0 nch width=0.5
+.ends inv
+.subckt and2 a b y vp
+Xp1 bar a vp vp pch width=1
+Xp2 bar b vp vp pch width=1
+Xn1 bar a mid 0 nch width=1
+Xn2 mid b 0 0 nch width=1
+Xbuf bar y vp inv
+.ends and2
+.subckt or2 a b y vp
+Xp1 mid a vp vp pch width=2
+Xp2 bar b mid vp pch width=2
+Xn1 bar a 0 0 nch width=0.5
+Xn2 bar b 0 0 nch width=0.5
+Xbuf bar y vp inv
+.ends or2
