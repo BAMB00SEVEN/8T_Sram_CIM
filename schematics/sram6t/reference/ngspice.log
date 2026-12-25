@@ -1,0 +1,46 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: /workspace/scratch/22af9aa0ef5d/day2/sram6t/tb6.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+q                                   8.0994e-09
+qb                                         1.8
+vp                                         1.8
+bl                                         1.8
+wl                                           0
+blb                                        1.8
+wr                                           0
+rd                                           0
+en1                                          0
+en0                                          0
+pc                                           0
+pr                                           0
+pcb                                          0
+bpc#branch                                   0
+bwl#branch                                   0
+vpr2#branch                                  0
+vpr#branch                                   0
+vrd#branch                                   0
+vwr#branch                                   0
+vw0#branch                                   0
+vw1#branch                                   0
+vdd#branch                        -1.47892e-11
+
+ Reference value :  8.98367e-09
+No. of Data Rows : 4306
+binary raw file "cell6.raw"
+tw1                 =  5.138489e-11 targ=  1.576385e-09 trig=  1.525000e-09
+tw0                 =  2.693240e-11 targ=  1.155193e-08 trig=  1.152500e-08
+disturb1            =  1.592185e-01 at=  6.061231e-09
+disturb0            =  1.592185e-01 at=  1.606123e-08
+Note: Simulation executed from .control section 
