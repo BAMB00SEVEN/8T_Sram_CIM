@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.gz binary
+# Keep archived traces, CSVs, model hashes and citation export byte-for-byte.
+evidence/** -text
+schematics/sram6t/reference/** -text
+*.ris -text
